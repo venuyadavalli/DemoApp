@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Login Page</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      background-image: url('images/bg.jpeg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    form {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-radius: 15px;
+      padding: 30px 40px;
+      width: 320px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.37);
+      color: #fff;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.2);
+      color: #fff;
+    }
+
+    input[type="text"]::placeholder,
+    input[type="password"]::placeholder {
+      color: #ddd;
+    }
+
+    input[type="submit"],
+    .signup-btn {
+      width: 100%;
+      padding: 12px;
+      margin-top: 10px;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    input[type="submit"] {
+      background-color: #00c6ff;
+      background-image: linear-gradient(45deg, #00c6ff, #0072ff);
+      color: white;
+    }
+
+    input[type="submit"]:hover {
+      background-image: linear-gradient(45deg, #0072ff, #00c6ff);
+    }
+
+    .signup-btn {
+      background-color: #ffffff40;
+      color: #fff;
+      border: 1px solid #fff;
+      text-decoration: none;
+      display: inline-block;
+      text-align: center;
+    }
+
+    .signup-btn:hover {
+      background-color: #ffffff70;
+    }
+  </style>
+</head>
+<body>
+  <form action="LoginServlet" method="post">
+    <h2>Login Form</h2>
+    <input type="text" name="username" placeholder="Username" required />
+    <input type="password" name="password" placeholder="Password" required />
+    <input type="submit" value="Login" />
+    
+    <!-- Signup Button (as link styled like button) -->
+    <a href="Signup.html" class="signup-btn">Signup</a>
+  </form>
+</body>
+</html>
